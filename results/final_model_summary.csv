@@ -1,0 +1,9 @@
+Metric,Value
+Model,Tuned Random Forest
+Classification Threshold,0.3
+Accuracy,0.532
+Potable Precision,0.4459
+Potable Recall,0.8203
+Potable F1-Score,0.5777
+ROC-AUC,0.6689
+PR-AUC,0.6048
